@@ -1,4 +1,7 @@
-# testeDevFullStack
+# Teste Técnico Full Stack
+
+<img width="600" height="400" alt="senac-learning" src="https://github.com/user-attachments/assets/cfc3c50e-4eeb-4702-be10-bfcceb25edcd" />
+
 
 Projeto do teste técnico — frontend em React (Vite + Tailwind) e backend em Laravel com SQLite.
 
@@ -33,7 +36,7 @@ Fluxos principais / testes rápidos
 
 - Login (via frontend)
 
-  - Use CPF: 12345678901 e senha: senha123 (Usuário de teste admin)
+  - Use CPF: '12345678901' e senha: 'senha123' (Usuário de teste admin)
   - Após login, o token é salvo no localStorage e o app redireciona para `/users`.
 
 - API (Postman / curl)
